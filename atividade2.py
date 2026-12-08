@@ -9,10 +9,12 @@ print("para parcelamento em mais de 3 vezes disque : 4")
 forma_de_pagamento = int(input("por favor,insira qual a forma de pagamento conforme as informações ditas acima: "))
 
 if forma_de_pagamento == 1:
-    valor_total = (valor_da_compra * 0.10) * 100
+    valor_desconto = (valor_da_compra * 0.10) 
+    valor_total = valor_da_compra - valor_desconto
     print(f"o valor total da compra é de : {valor_total:.2f}")
 elif forma_de_pagamento == 2:
-    valor_total = (valor_da_compra * 0.05) * 100
+    valor_desconto = (valor_da_compra * 0.05) * 100
+    valor_total = valor_da_compra - valor_desconto
     print(f"o valor total da compra é de : {valor_total:.2f}")
 elif forma_de_pagamento == 3:
     valor_total = valor_da_compra
