@@ -1,0 +1,1 @@
+print("programa que analisa o total a pagar")
