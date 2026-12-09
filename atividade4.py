@@ -10,7 +10,7 @@ valores = [
     ("MG", 31, 32, 33, 34, 35, 37, 38), ("RJ", 21, 22, 24), ("SP", 11, 12, 13, 14, 15, 16, 17, 18, 19), 
 ]
 
-print("Programa para calcular o IPVA a ser pago por um veículo")
+print("programa para ver os DDD'S de cada estado")
 print()
 
 estado = int(input("Informe o ddd: "))
